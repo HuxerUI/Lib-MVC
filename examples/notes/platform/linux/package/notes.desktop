@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=notes
+Exec=notes
+Icon=notes
+Categories=Utility;
+Terminal=false

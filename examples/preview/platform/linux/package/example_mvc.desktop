@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=MVC Preview
+Exec=example_mvc
+Icon=example_mvc
+Categories=Utility;
+Terminal=false

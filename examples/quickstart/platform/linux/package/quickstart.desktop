@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=quickstart
+Exec=quickstart
+Icon=quickstart
+Categories=Utility;
+Terminal=false
