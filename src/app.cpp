@@ -215,10 +215,10 @@ std::optional<huxerui::ThemeDefinition> HxTheme::Resolve() const {
       return huxerui::MaterialThemeDefinition();
     case Preset::MaterialDark:
       return huxerui::MaterialDarkThemeDefinition();
-    case Preset::FlatLight:
-      return huxerui::FlatThemeDefinition();
-    case Preset::FlatDark:
-      return huxerui::FlatDarkThemeDefinition();
+    case Preset::HuxerLight:
+      return huxerui::HuxerThemeDefinition();
+    case Preset::HuxerDark:
+      return huxerui::HuxerDarkThemeDefinition();
     case Preset::None:
       return std::nullopt;
   }

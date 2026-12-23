@@ -129,7 +129,7 @@ const HxApplication application = HxApplication::Make<CounterController>({
 
 ### Theming, multi-window, and declarative interop
 
-- **`HxTheme`**: lazy theme descriptor (`MaterialLight()`, `MaterialDark()`, `FlatLight()`, `FlatDark()`, `Custom(...)`, `None()`) with zero static-initialization overhead. Switch themes at runtime without unmounting views via `HxApplication::SetCurrentTheme(...)` or `app.SetTheme(...)`.
+- **`HxTheme`**: lazy theme descriptor (`MaterialLight()`, `MaterialDark()`, `HuxerLight()`, `HuxerDark()`, `Custom(...)`, `None()`) with zero static-initialization overhead. Switch themes at runtime without unmounting views via `HxApplication::SetCurrentTheme(...)` or `app.SetTheme(...)`.
 - **`HxOpenWindow`**: open secondary native windows directly from a `RootType`, factory, or `HxRef`, automatically inheriting and tracking the active `HxApplication` theme.
 - **Bidirectional interop**:
   - Embed imperative views/controllers inside declarative HuxerUI trees via `view->AsView()`, `controller->AsView()`, `HxMount(...)`, or `HxMountRoot(...)`.

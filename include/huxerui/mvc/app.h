@@ -60,10 +60,10 @@ public:
     MaterialLight,
     /// Material Design dark theme.
     MaterialDark,
-    /// Flat light theme.
-    FlatLight,
-    /// Flat dark theme.
-    FlatDark,
+    /// Huxer Design light theme.
+    HuxerLight,
+    /// Huxer Design dark theme.
+    HuxerDark,
     /// Disables automatic root theme wrapping.
     None,
   };
@@ -88,16 +88,16 @@ public:
     return HxTheme(Preset::MaterialDark);
   }
 
-  /// @brief Selects the built-in Flat light theme.
-  /// @return HxTheme descriptor for FlatTheme.
-  static HxTheme FlatLight() noexcept {
-    return HxTheme(Preset::FlatLight);
+  /// @brief Selects the built-in Huxer light theme.
+  /// @return HxTheme descriptor for HuxerTheme.
+  static HxTheme HuxerLight() noexcept {
+    return HxTheme(Preset::HuxerLight);
   }
 
-  /// @brief Selects the built-in Flat dark theme.
-  /// @return HxTheme descriptor for FlatDarkTheme.
-  static HxTheme FlatDark() noexcept {
-    return HxTheme(Preset::FlatDark);
+  /// @brief Selects the built-in Huxer dark theme.
+  /// @return HxTheme descriptor for HuxerDarkTheme.
+  static HxTheme HuxerDark() noexcept {
+    return HxTheme(Preset::HuxerDark);
   }
 
   /// @brief Disables automatic root theme wrapping at application startup.

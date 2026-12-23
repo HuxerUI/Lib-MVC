@@ -897,8 +897,8 @@ protected:
     auto root = HxMake<HxVStack>(8.0F);
     SetView(root);
     field_ = root->Emplace<HxTextField>("KeepMe");
-    auto btn = root->Emplace<HxButton>("SwitchToFlat");
-    btn->SetOnClick([] { HxApplication::SetCurrentTheme(HxTheme::FlatLight()); });
+    auto btn = root->Emplace<HxButton>("SwitchToHuxer");
+    btn->SetOnClick([] { HxApplication::SetCurrentTheme(HxTheme::HuxerLight()); });
     root->Emplace<HxHostView>([] {
       last_observed_surface = UseTheme().colors.surface;
       return Text("ThemeProbe");
@@ -948,7 +948,7 @@ void TestHxApplicationAndRuntimeTheme() {
     CHECK(ThemeProbeController::last_observed_surface != light_surface);
 
     // Runtime theme switch via static HxApplication::SetCurrentTheme() inside button click callback.
-    ui.Find(UiSelector::Text("SwitchToFlat")).Tap();
+    ui.Find(UiSelector::Text("SwitchToHuxer")).Tap();
     ui.Pump();
     CHECK(ThemeProbeController::unload_count == 0);
     CHECK(ui.Find(UiSelector::Value("KeepMe")).Exists());
