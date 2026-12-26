@@ -1,8 +1,11 @@
 [package]
-namespace = "huxerui"
-name      = "mvc"
-version   = "0.1.0"
-standard  = "c++23"
+namespace   = "huxerui"
+name        = "mvc"
+version     = "0.1.0"
+standard    = "c++23"
+license     = "MIT"
+repo        = "https://github.com/HuxerUI/Lib-MVC"
+description = "Imperative OOP MVC UI wrapper library built on HuxerUI"
 
 # The library's public identity. huxerui.rules derives the resource namespace from it the way the CMake
 # declaration does, so both declarations project the same library. `name`, `id`, and `namespace` are the
@@ -19,7 +22,7 @@ namespace = "huxerui::mvc"
 # cpp_modules_gen = true
 
 [dependencies]
-huxerui.huxerui = "0.9.5"
+huxerui.huxerui = "0.9.6"
 
 [targets.huxerui_mvc]
 kind = "lib"
